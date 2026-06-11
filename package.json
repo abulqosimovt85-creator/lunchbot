@@ -1,0 +1,28 @@
+{
+  "name": "lunch-poll-bot",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "poll",
+    "lunch",
+    "employee",
+    "voting"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A professional Telegram bot for collecting employee lunch poll votes with PostgreSQL, MongoDB (optional), and Excel export capabilities",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "mongoose": "^9.7.0",
+    "node-telegram-bot-api": "^0.67.0",
+    "pg": "^8.21.0"
+  }
+}
